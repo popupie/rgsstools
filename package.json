@@ -1,0 +1,22 @@
+{
+  "name": "rgsstools",
+  "version": "0.1.0",
+  "description": "Package RPG Maker XP, VX, and VX Ace games for URGE's browser runtime.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "rgsstools": "bin/rgsstools.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node bin/rgsstools.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "packageManager": "pnpm@10.15.0"
+}
